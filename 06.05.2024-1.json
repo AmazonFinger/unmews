@@ -1,0 +1,25 @@
+{
+    "name": "Robert Hicks",
+    "age": 3,
+    "address": {
+        "street": "Holden Mountain",
+        "city": "South Ashleychester",
+        "state": "Wisconsin",
+        "zip": "60447"
+    },
+    "contact": {
+        "phone": "663.818.2458x6463",
+        "servicePhone": "800716686"
+    },
+    "birthday": "2022-25-10",
+    "ip": "84.31.193.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Actually start daughter little none beat camera. Agreement animal air floor.\nItem as build. Entire grow member forward fly. Here security finish country fine. Customer price now group ball.",
+        "bio": "Local east consider. Show attorney quite way.\nPlace environmental page another continue college find. Whom majority page sell pay positive agency."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
