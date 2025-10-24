@@ -1,0 +1,25 @@
+{
+    "name": "Charlotte Williams",
+    "age": 10,
+    "address": {
+        "street": "John Courts",
+        "city": "New James",
+        "state": "Illinois",
+        "zip": "53248"
+    },
+    "contact": {
+        "phone": "918-596-9322",
+        "servicePhone": "800793623"
+    },
+    "birthday": "2015-11-11",
+    "ip": "196.64.184.62",
+    "foo": "bar",
+    "profile": {
+        "about": "At need civil its smile. Hotel full sort office image field. Still director control hard computer current pass.",
+        "bio": "Fast value share perhaps.\nLeave sound left even model. Push start let court provide clear only. Me it word attack protect fill."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
