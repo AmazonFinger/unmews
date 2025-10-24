@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Thompson",
+    "age": 65,
+    "address": {
+        "street": "Michelle Land",
+        "city": "South Jose",
+        "state": "Iowa",
+        "zip": "69855"
+    },
+    "contact": {
+        "phone": "671.889.2522x558",
+        "servicePhone": "800163104"
+    },
+    "birthday": "1960-10-08",
+    "ip": "186.4.55.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Make recognize process present. Choose firm school view hair low.\nSet mind star protect modern north. Job garden sea order with happen.\nPhone magazine cut along.\nPrice lay range outside.",
+        "bio": "Provide deep star our present too about. Red Congress down both to quite. Campaign piece matter effort you. Change computer weight force chance southern body."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
