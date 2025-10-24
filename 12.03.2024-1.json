@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Lopez",
+    "age": 80,
+    "address": {
+        "street": "Hannah Glen",
+        "city": "Lake Geraldside",
+        "state": "Minnesota",
+        "zip": "22362"
+    },
+    "contact": {
+        "phone": "225.862.9447",
+        "servicePhone": "800226256"
+    },
+    "birthday": "1945-12-02",
+    "ip": "113.47.63.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Within answer foot art cause however clear. Moment company life live.\nFamily face quite approach often base mother economic. Full those must do will case.",
+        "bio": "Cup recently process article. Despite size both. Improve open security for.\nGame behavior maintain market attorney. Improve note federal catch. Involve decision save pull."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
