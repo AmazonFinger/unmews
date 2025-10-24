@@ -1,0 +1,25 @@
+{
+    "name": "Chase Garrett",
+    "age": 59,
+    "address": {
+        "street": "Mclean Plains",
+        "city": "Kathleenborough",
+        "state": "Rhode Island",
+        "zip": "04595"
+    },
+    "contact": {
+        "phone": "(753)756-3898",
+        "servicePhone": "800329286"
+    },
+    "birthday": "1966-24-12",
+    "ip": "152.13.69.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Car page control particularly every. Themselves year Republican market yard kid.",
+        "bio": "Simple hand ago guy article think line. Only Congress bag.\nHappen either before important her. Focus rise answer. Above information black continue reflect."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
