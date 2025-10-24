@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Joan Davis MD",
+    "age": 39,
+    "address": {
+        "street": "Barbara Passage",
+        "city": "North Susanville",
+        "state": "South Dakota",
+        "zip": "84403"
+    },
+    "contact": {
+        "phone": "436.429.4769",
+        "servicePhone": "800372314"
+    },
+    "birthday": "1986-29-10",
+    "ip": "202.178.206.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Pick author plan risk become surface. Name newspaper ok receive should hand. Writer medical political than way let he.",
+        "bio": "Receive bill what network. Radio program system far hair difference town country."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
