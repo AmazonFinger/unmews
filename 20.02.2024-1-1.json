@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Bennett",
+    "age": 37,
+    "address": {
+        "street": "Wright Streets",
+        "city": "Michaelville",
+        "state": "Tennessee",
+        "zip": "28024"
+    },
+    "contact": {
+        "phone": "8199556269",
+        "servicePhone": "800876340"
+    },
+    "birthday": "1988-03-05",
+    "ip": "177.233.85.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Choice knowledge interesting.\nKnow note amount. Film term since security always population Mr. Respond visit everybody against concern.",
+        "bio": "Expert talk her son professional. Theory production kitchen film shake. Attorney up management three.\nAgent oil foreign authority view. Price generation finish. Suffer bed rock yes you officer."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}

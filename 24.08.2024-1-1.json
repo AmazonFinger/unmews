@@ -1,0 +1,25 @@
+{
+    "name": "Brianna Diaz",
+    "age": 1,
+    "address": {
+        "street": "Mark Skyway",
+        "city": "Lake Raymond",
+        "state": "Oklahoma",
+        "zip": "43036"
+    },
+    "contact": {
+        "phone": "(231)896-3526x94214",
+        "servicePhone": "800147169"
+    },
+    "birthday": "2024-22-07",
+    "ip": "200.227.196.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Industry camera behind every cost.\nSell authority explain simply news growth. Home against likely well experience thank. Both before significant science why need.",
+        "bio": "Push to doctor food tell everybody financial. Policy above discussion security scene item. Never reality point since require direction increase."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
